@@ -1,0 +1,1077 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - moin
+    - hey there
+    - let's go
+    - hey dude
+    - goodmorning
+    - goodevening
+    - good afternoon
+
+- intent: goodbye
+  examples: |
+    - cu
+    - good by
+    - cee you later
+    - good night
+    - bye
+    - goodbye
+    - have a nice day
+    - see you around
+    - bye bye
+    - see you later
+
+- intent: affirm
+  examples: |
+    - yes
+    - y
+    - indeed
+    - of course
+    - that sounds good
+    - correct
+
+- intent: deny
+  examples: |
+    - no
+    - n
+    - never
+    - I don't think so
+    - don't like that
+    - no way
+    - not really
+
+- intent: inquire_daily_cat_food_amount
+  examples: |
+    - What is the recommended daily amount of cat food for different life stages?
+    - How much cat food should I provide daily based on life stages?
+    - Can you guide me on the appropriate daily cat food portions for different life stages?
+    - What's the suggested daily cat food intake for various life stages?
+    - How should I adjust the daily cat food amount according to life stages?
+    - Could you provide information on the recommended daily cat food quantity for different life stages?
+    - What is the ideal daily cat food portion considering various life stages?
+    - Can you advise me on the proper daily cat food amounts based on life stages?
+    - How should I determine the daily cat food portions for different life stages?
+    - What's the recommended daily cat food allowance for each life stage?
+
+- intent: inquire_feeding_guidelines
+  examples: |
+    - Are there specific feeding guidelines for kittens versus adult cats?
+    - Can you provide information on feeding recommendations for kittens compared to adult cats?
+    - Are there distinct feeding guidelines for kittens as opposed to adult cats?
+    - Could you share the recommended feeding instructions for kittens versus adult cats?
+    - Is there a difference in feeding guidelines for kittens and adult cats?
+    - Can you guide me on how to adjust feeding for kittens versus adult cats?
+    - Are there specific nutritional requirements for kittens compared to adult cats?
+    - Could you elaborate on the feeding distinctions between kittens and adult cats?
+    - What are the feeding recommendations for different life stages, especially kittens and adult cats?
+    - Is there a separate set of feeding guidelines for kittens and adult cats?
+
+- intent: inquire_cat_food_type
+  examples: |
+    - Should I feed my cat wet or dry food, or a combination of both?
+    - What's the recommended choice between wet and dry cat food, or a mix of both?
+    - Can you advise on whether I should opt for wet food, dry food, or a combination for my cat's diet?
+    - Is it better to feed my cat wet food, dry food, or a blend of both?
+    - Should I choose wet, dry, or a combination of cat food for optimal nutrition?
+    - Can you guide me on the best option for my cat: wet food, dry food, or a mix of both?
+    - Is there a preference for feeding cats wet, dry, or a combination of both types of food?
+    - What's the ideal cat food choice: wet, dry, or a combination?
+    - Could you provide recommendations on whether to feed my cat wet, dry, or a combination of both foods?
+    - Is there a specific advantage to feeding my cat either wet or dry food, or a combination of both?
+
+- intent: determine_cat_portion_size
+  examples: |
+    - How do I determine the right portion size for my cat's meals?
+    - Can you guide me on calculating the appropriate portion size for my cat's meals?
+    - What's the method for determining the correct meal portion size for my cat?
+    - How should I figure out the right amount of food to feed my cat in each meal?
+    - Can you provide advice on determining the appropriate portion size for my cat's meals?
+    - What factors should I consider when determining the portion size for my cat's meals?
+    - Is there a formula or guideline for figuring out the ideal portion size for my cat's meals?
+    - Could you share tips on how to establish the right meal portion size for my cat?
+    - Are there specific considerations when determining the portion size for my cat's meals?
+    - Can you help me understand how to adjust the portion size based on my cat's needs?
+    -  how much portion should my cat have
+
+
+
+- intent: inquire_feeding_human_food
+  examples: |
+    - Can I feed my cat human food, or should I stick to commercial cat food?
+    - Is it acceptable to include human food in my cat's diet, or is commercial cat food the better choice?
+    - Can I provide my cat with human food, or is it essential to stick to commercial cat food?
+    - Should I consider incorporating human food into my cat's diet, or is commercial cat food recommended exclusively?
+    - Is it safe to feed my cat human food, or should I rely solely on commercial cat food?
+    - Can I offer human food as a part of my cat's diet, or is it better to choose commercial cat food?
+    - Are there specific considerations or risks associated with feeding my cat human food instead of commercial cat food?
+    - Should I avoid feeding my cat human food and stick to a diet of commercial cat food?
+    - What are the pros and cons of including human food in my cat's diet versus sticking to commercial cat food?
+    - Can you provide guidance on the suitability of feeding human food to my cat compared to commercial cat food?
+
+- intent: inquire_senior_cat_diet
+  examples: |
+    - Are there special dietary considerations for senior cats?
+    - Can you provide information on specific dietary needs for senior cats?
+    - Should I make special dietary adjustments for my senior cat?
+    - Are there specific nutritional considerations for older cats that I should be aware of?
+    - Can you guide me on tailoring the diet for my senior cat's specific needs?
+    - Are there special dietary requirements for cats as they age into their senior years?
+    - Should I adjust my senior cat's diet, and if so, how?
+    - What are the unique nutritional considerations for cats in their senior years?
+    - Can you advise on any dietary changes necessary for my aging cat?
+    - Are there particular nutrients or supplements that senior cats may need in their diet?
+
+- intent: maintain_healthy_weight
+  examples: |
+    - How can I help my cat maintain a healthy weight through its feeding routine?
+    - Can you provide tips on ensuring my cat maintains a healthy weight through its diet?
+    - What steps can I take in the feeding routine to help my cat achieve and maintain a healthy weight?
+    - Are there specific feeding practices that can contribute to my cat's healthy weight maintenance?
+    - Can you advise on establishing a feeding routine that supports my cat's weight management?
+    - How should I structure my cat's meals to promote and sustain a healthy weight?
+    - Are there dietary strategies to prevent weight issues in my cat through its feeding routine?
+    - Can you guide me on maintaining a healthy weight for my cat through its diet?
+    - What considerations should I keep in mind to prevent obesity and ensure a healthy weight for my cat?
+    - Are there specific feeding guidelines to follow for maintaining a healthy weight in cats?
+
+
+- intent: transition_cat_food
+  examples: |
+    - How should I go about transitioning my cat to a new type of cat food?
+    - What steps can I take to introduce my cat to a different diet?
+    - Can you provide guidance on shifting my cat from one type of cat food to another?
+    - What considerations should I keep in mind when changing my cat's diet from dry to wet food, or vice versa?
+    - Are there specific guidelines for transitioning my cat from kibble-only to a diet that includes wet food?
+    - How do I smoothly shift my cat's diet from store-bought to homemade?
+    - What steps should I follow to change my cat's diet from a commercial brand to a more natural or raw food diet?
+    - Can you provide advice on transitioning my cat from a fish-based diet to one with poultry or other protein sources?
+    - What is the best approach for transitioning my cat to a different brand of cat food for better nutrition?
+    - How should I go about changing my cat's diet from a commercial brand to a homemade diet with carefully selected ingredients?
+- intent: suggest_cat_treats
+  examples: |
+    - Can you suggest some safe and healthy human foods that can be used as treats for cats?
+    - What are some safe and healthy human foods that can be given as treats to my cat?
+    - Do you have recommendations for human foods that can be used as safe and healthy treats for cats?
+    - Can you provide a list of human foods that are safe and healthy for cats and can be used as treats?
+    - What are some alternative human foods that I can use as treats for my cat?
+    - Could you suggest safe and nutritious human foods that cats can enjoy as treats?
+    - Are there specific human foods that are safe for cats and can be used as treats in training?
+    - Do you have any ideas for healthy human foods that I can offer as occasional treats to my cat?
+    - Can you recommend some human foods that are both safe and appealing as treats for cats?
+    - What are some options for incorporating safe and healthy human foods into my cat's treat rotation?
+
+- intent: consider_cat_diet_allergies
+  examples: |
+    - What are the key considerations when selecting a diet for a cat with food allergies or sensitivities?
+    - Can you provide guidance on choosing a diet for a cat with food allergies or sensitivities?
+    - What factors should I consider when picking a diet for my cat with known food allergies or sensitivities?
+    - Are there specific things to keep in mind when selecting a diet for a cat prone to food allergies?
+    - How can I choose the right diet for my cat if they have food allergies or sensitivities?
+    - Can you outline the important considerations for a cat's diet when dealing with food allergies?
+    - What steps should I take to ensure a suitable diet for my cat with known food sensitivities?
+    - Are there specific ingredients I should avoid when selecting a diet for a cat with food allergies?
+    - Can you provide a list of hypoallergenic ingredients that are safe for cats with food sensitivities?
+    - What are the potential triggers that I need to be cautious of when selecting a diet for my cat with food allergies?
+
+- intent: determine_cat_overweight
+  examples: |
+    - How can I determine if my cat is overweight?
+    - What signs should I look for to assess if my cat is carrying excess weight?
+    - Can you provide guidance on determining if my cat is at a healthy weight or overweight?
+    - What steps can I take to evaluate the body condition of my cat and identify signs of overweight?
+    - Are there specific indicators or measurements that can help me determine if my cat is carrying too much weight?
+    - How do I assess the ideal weight range for my cat's breed and size?
+    - Can you outline the visual and tactile cues that indicate if a cat is overweight?
+    - What role does a veterinarian play in helping me determine if my cat is overweight?
+    - How often should I monitor my cat's weight to ensure they stay within a healthy range?
+    - What are the health risks associated with having an overweight cat, and why is weight management important?
+
+- intent: signs_cat_inadequate_nutrition
+  examples: |
+    - What signs should I look for to know if my cat is not getting the right nutrition?
+    - Can you provide guidance on identifying signs of inadequate nutrition in my cat?
+    - How can I tell if my cat is not receiving the proper nutrients in their diet?
+    - What are the red flags that indicate my cat may be lacking essential nutrients?
+    - Are there specific behaviors or physical symptoms that suggest my cat's diet is nutritionally insufficient?
+    - How does a cat's coat condition serve as an indicator of their nutritional health?
+    - What role does overall energy levels and activity play in assessing my cat's nutritional status?
+    - Can you outline the signs of malnutrition or nutritional deficiencies in cats?
+    - How does weight loss or weight gain factor into identifying inadequate nutrition in my cat?
+    - What behavioral changes should I be aware of that may signal nutritional deficiencies in my cat?
+
+- intent: importance_water_cat_diet
+  examples: |
+    - Why is water important in a cat's diet?
+    - Can you explain the significance of water in a cat's nutritional needs?
+    - How does water contribute to a cat's overall health and well-being?
+    - What role does hydration play in maintaining a cat's optimal health?
+    - Are there specific reasons why water is crucial for a cat's diet?
+    - How does water support various bodily functions in cats?
+    - Can you outline the potential health risks associated with dehydration in cats?
+    - Why is it essential to ensure that my cat receives an adequate amount of water in their diet?
+    - How can I recognize signs of dehydration in my cat?
+    - Are there specific cat breeds or age groups that may require increased attention to hydration?
+
+- intent: cat_diet_supplements_vitamins
+  examples: |
+    - Are there specific supplements or vitamins that are recommended for a cat's diet?
+    - Can you provide guidance on adding supplements or vitamins to my cat's diet?
+    - When should I consider incorporating supplements or vitamins into my cat's diet?
+    - What are the potential benefits of adding supplements or vitamins to a cat's diet?
+    - Are there specific health conditions or life stages where supplements are particularly beneficial for cats?
+    - How does the type of cat food, such as raw, homemade, or commercial, impact the need for supplements?
+    - Can you recommend essential vitamins and minerals that should be included in a cat's diet?
+    - What signs or symptoms may indicate that my cat needs additional supplements or vitamins?
+    - Are there specific breeds or age groups of cats that may benefit from certain supplements?
+
+- intent: cat_feeding_impact_behavior
+  examples: |
+    - Can a cat's feeding routine impact their behavior?
+    - Are there ways in which a cat's behavior can be influenced by their feeding routine?
+    - How does the feeding schedule affect a cat's overall behavior?
+    - Can you explain the connection between a cat's feeding routine and their behavior?
+    - What behavioral issues can be linked to a cat's feeding habits?
+    - Are there specific strategies to address behavioral issues related to feeding in cats?
+    - How does free-feeding versus scheduled feeding impact a cat's behavior?
+    - Can you provide guidance on transitioning a cat from free-feeding to a scheduled feeding routine?
+    - Are there signs that my cat's behavior is linked to dissatisfaction with their current feeding routine?
+    - How can I address aggressive behavior in multi-cat households related to feeding time?
+
+- intent: cat_refuses_to_eat
+  examples: |
+    - What steps should I take if my cat suddenly refuses to eat?
+    - How should I handle a situation where my cat's appetite has changed unexpectedly?
+    - Can you provide guidance on what to do if my cat is not eating as usual?
+    - What could be the potential reasons for a sudden change in my cat's appetite?
+    - Are there specific signs or symptoms that indicate my cat is experiencing a loss of appetite?
+    - How long should I wait before taking action if my cat refuses to eat?
+    - Can you suggest ways to encourage my cat to eat when they are not showing interest in their food?
+    - What role does stress or environmental changes play in a cat's loss of appetite, and how can it be addressed?
+    - Are there specific health conditions that may cause a sudden decline in a cat's appetite?
+    - Can you provide tips on changing my cat's diet to entice them to eat?
+
+- intent: outdoor_cats_nutritional_needs
+  examples: |
+    - Do outdoor cats have different nutritional needs?
+    - How do the nutritional requirements of outdoor cats differ from those of indoor cats?
+    - Can you explain the factors that contribute to the unique nutritional needs of outdoor cats?
+    - Are there specific dietary considerations for cats that spend time outdoors?
+    - How does the level of physical activity and energy expenditure impact the nutritional needs of outdoor cats?
+    - Can you provide guidance on adjusting the feeding routine for outdoor cats compared to indoor cats?
+    - Are there certain nutrients or supplements that outdoor cats may require more of in their diet?
+    - What role does access to hunting or scavenging play in meeting the nutritional needs of outdoor cats?
+    - How can I ensure that my outdoor cat receives a balanced diet that supports their lifestyle?
+    - Can you recommend specific cat foods or formulations designed for outdoor cats?
+
+- intent: changing_cat_food_variety
+  examples: |
+    - How often should I change the type or flavor of cat food to provide variety in their diet?
+    - Is it necessary to regularly change the type or flavor of cat food to ensure a balanced diet?
+    - Can you provide guidance on introducing variety in my cat's diet by changing their food type or flavor?
+    - What are the potential benefits of rotating cat food types or flavors for a cat's overall health?
+    - How does offering variety in a cat's diet contribute to their mental and physical well-being?
+    - Are there specific risks or concerns associated with frequently changing the type or flavor of cat food?
+    - Can you recommend a schedule or frequency for introducing new types or flavors of cat food?
+    - What signs should I look for to determine if my cat enjoys or benefits from a varied diet?
+    - How can I prevent digestive upset or transitions issues when changing my cat's food type or flavor?
+    - Can you provide information on mixing different types or flavors of cat food to gradually introduce variety?
+
+- intent: homemade_cat_food_safety
+  examples: |
+    - Is it safe to prepare homemade cat food?
+    - Can you provide guidance on preparing homemade cat food safely?
+    - What precautions should be taken to ensure a balanced and safe homemade diet for cats?
+    - Are there specific risks or considerations associated with making cat food at home?
+    - How can I ensure that the homemade cat food I prepare meets my cat's nutritional requirements?
+    - Can you provide information on formulating a balanced homemade cat food recipe?
+    - Are there potential nutrient deficiencies or excesses to watch out for when preparing homemade cat food?
+    - What role do vitamins, minerals, and supplements play in ensuring a complete and balanced homemade cat diet?
+    - Can you recommend reputable resources or recipes for preparing homemade cat food?
+    - How often should I consult with a veterinarian when preparing homemade cat food to ensure it meets my cat's changing needs?
+
+
+- intent: cat_toys_engagement
+  examples: |
+    - What are some indoor exercises that can help keep my cat active and healthy?
+    - Can you recommend interactive toys that engage my cat and promote physical activity?
+    - How can I make playtime more stimulating for my cat with the right toys?
+    - Are there specific toys that encourage exercise and mental stimulation in cats?
+    - Can you suggest toys that cater to different age groups for optimal engagement and exercise?
+    - What role do interactive toys play in preventing boredom and encouraging movement in cats?
+    - How do I choose toys that align with my cat's preferences and exercise needs?
+    - Can you provide insights into rotating toys to maintain my cat's interest and exercise routine?
+    - How often should I introduce new toys to keep my cat engaged in play and exercise?
+
+
+- intent: cat_breeds_exercise_requirements
+  examples: |
+    - Are there specific breeds that require more exercise than others?
+    - Can you provide information on which cat breeds are known to be more active and require extra exercise?
+    - How do exercise requirements vary among different cat breeds?
+    - Are there certain breeds that have higher energy levels and need more play and exercise?
+    - Can you recommend cat breeds that are generally more sedentary and require less exercise?
+    - What factors contribute to the exercise needs of different cat breeds?
+    - How can I determine the activity level of my cat based on its breed characteristics?
+    - Are there breeds that are more prone to weight gain, requiring additional exercise for weight management?
+    - Can you suggest play activities that cater to the specific exercise needs of high-energy cat breeds?
+    - What breeds are known for their love of interactive play and mental stimulation exercises?
+
+
+- intent: cat_stimulating_environment
+  examples: |
+    - How can I create a stimulating environment to encourage natural exercise behaviors in my cat?
+    - Can you provide tips on setting up an environment that promotes physical activity and mental stimulation for my cat?
+    - What changes can I make to my home to create a more engaging and stimulating space for my cat to exercise?
+    - Are there specific elements, such as climbing structures or hiding spots, that contribute to a stimulating cat environment?
+    - How can I utilize vertical spaces to encourage climbing and jumping as part of my cat's exercise routine?
+    - Can you recommend interactive toys or features that enhance a stimulating environment for cats?
+    - What role do scratching posts or pads play in creating a dynamic and exercise-friendly atmosphere for my cat?
+    - How should I arrange furniture or create designated play areas to encourage spontaneous exercise for my cat?
+    - Can you provide insights into the importance of visual stimulation, such as window views or bird feeders, for cat exercise?
+    - Are there specific scents or pheromones that can be introduced to create a more engaging environment for my cat?
+
+
+- intent: overweight_cats_exercise
+  examples: |
+    - Are there exercises or activities that help overweight cats lose weight in a healthy way?
+    - Can you recommend safe and effective exercises for helping my overweight cat lose weight?
+    - What types of activities are suitable for promoting weight loss in cats without putting strain on their joints?
+    - How can I design a tailored exercise routine for my overweight cat to encourage gradual weight loss?
+    - Are there specific play techniques that target weight loss and increased physical activity in cats?
+    - Can you suggest low-impact exercises suitable for overweight or obese cats to avoid injury?
+    - What role does the intensity and duration of exercise play in a weight loss plan for cats?
+    - Are there outdoor activities that can contribute to weight loss for cats with access to safe outdoor spaces?
+    - How does the use of interactive feeding toys or puzzle feeders contribute to weight loss in cats?
+    - Can you provide guidance on incorporating aerobic exercises to promote healthy weight loss in cats?
+
+- intent: outdoor_exercises_cats
+  examples: |
+    - Can you suggest safe outdoor exercises for my cat to enjoy?
+    - What outdoor activities are safe and enjoyable for cats to engage in?
+    - How can I create an outdoor environment that promotes exercise and play for my cat?
+    - Are there specific games or activities suitable for cats in an outdoor setting?
+    - Can you recommend safe ways to incorporate natural elements, like grass or plants, into outdoor exercises for cats?
+    - What role does the availability of climbing structures or trees play in outdoor exercise for cats?
+    - How can I safely introduce my cat to harness training for outdoor walks and exercises?
+    - Can you provide guidance on setting up a secure outdoor enclosure or catio for my cat's exercise?
+    - What impact does the use of interactive toys, such as feather wands, have on outdoor play for cats?
+    - How can I encourage my cat to explore and engage in natural behaviors during outdoor activities?
+
+- intent: age_related_exercise_considerations
+  examples: |
+    - Are there age-related considerations for exercising cats?
+    - How should I adapt the exercise routine for my cat based on their age?
+    - Can you provide insights into the exercise needs of kittens versus adult cats versus senior cats?
+    - What types of play and activities are suitable for kittens to encourage healthy growth and development?
+    - How can I tailor the exercise routine for adult cats to maintain their overall health and well-being?
+    - Can you recommend gentle exercises for senior cats to support their mobility and mental stimulation?
+    - What impact does the age of a cat have on the intensity and duration of exercise sessions?
+    - How can I create a balanced exercise routine that accommodates the changing energy levels of a cat as they age?
+    - Are there specific considerations for exercise routines for senior cats with arthritis or joint issues?
+    - Can you provide guidance on gradually adjusting play activities to cater to the evolving exercise needs of a cat?
+ 
+
+- intent: cat_training_exercise_equipment
+  examples: |
+    - How do I train my cat to use exercise wheels or other specialized equipment?
+    - Can you provide guidance on introducing my cat to an exercise wheel for indoor exercise?
+    - What steps should I take to train my cat to use specialized exercise equipment, like a cat treadmill?
+    - Are there specific techniques for encouraging my cat to use climbing structures or activity towers?
+    - How can I train my cat to engage with interactive toys that provide mental and physical stimulation?
+    - Can you recommend a gradual approach to introducing my cat to new exercise equipment?
+    - What role does positive reinforcement play in training cats to use specialized exercise gear?
+    - How should I acclimate my cat to the sounds or movements associated with exercise equipment?
+    - Are there specific commands or cues that can be used to guide my cat's behavior during exercise training?
+    - Can you provide tips for creating a positive and encouraging environment for training my cat on specialized equipment?
+
+- intent: cat_diet_and_exercise
+  examples: |
+    - What role does diet play in supporting my cat's exercise routine?
+    - How can I tailor my cat's diet to complement their exercise needs?
+    - Are there specific nutritional considerations based on the intensity and duration of my cat's exercise routine?
+    - Can you recommend a balanced diet that supports optimal energy levels for my active cat?
+    - What impact does the type of cat food have on my cat's ability to engage in regular exercise?
+    - How should I adjust my cat's feeding schedule to align with their exercise routine?
+    - Are there dietary supplements that can enhance my cat's performance and recovery during exercise?
+    - Can you provide insights into the importance of hydration in relation to my cat's exercise habits?
+    - What considerations should I keep in mind when feeding treats as a reward for exercise?
+    - How do I determine the appropriate portion sizes for my cat based on their exercise level?
+
+- intent: cat_health_conditions_and_exercise
+  examples: |
+    - Are there health conditions that may affect my cat's ability to exercise, and how can I accommodate them?
+    - Can you provide insights into how certain health conditions may impact my cat's exercise capabilities?
+    - What precautions should I take when exercising a cat with specific health issues, such as arthritis or heart conditions?
+    - How can I adapt the exercise routine for a cat with joint problems or mobility issues?
+    - Can you recommend exercises that are gentle and safe for cats with respiratory or cardiovascular conditions?
+    - What impact does obesity or weight-related health issues have on a cat's ability to engage in exercise?
+    - How should I modify the exercise routine for a cat recovering from surgery or injury?
+    - Can you provide guidance on creating a low-impact exercise plan for senior cats with age-related health conditions?
+    - How do I determine the appropriate level of exercise for a cat with diabetes or other metabolic disorders?
+
+- intent: exercise_tips_senior_cats
+  examples: |
+    - Can you provide tips for incorporating exercise into the routine of a senior cat?
+    - How can I encourage physical activity in my senior cat to maintain their health?
+    - Are there specific exercises that are suitable and safe for senior cats?
+    - Can you recommend a gentle exercise routine that aligns with the energy levels of my aging cat?
+    - What role does regular playtime play in supporting the well-being of senior cats?
+    - How can I adapt play activities to cater to the mobility and comfort of my senior cat?
+    - Are there age-appropriate toys that can encourage play and exercise for senior cats?
+    - Can you provide guidance on adjusting the frequency and duration of exercise for older cats?
+    - What impact does the environment have on the exercise habits of senior cats, and how can I optimize it?
+    - How should I consider my senior cat's health conditions or limitations when planning their exercise routine?
+
+- intent: creative_indoor_cat_exercise
+  examples: |
+    - What creative ways can I make indoor spaces more conducive to cat exercise?
+    - How can I transform my indoor environment to promote natural exercise behaviors for my cat?
+    - Can you suggest creative modifications or additions to my home that encourage indoor cat exercise?
+    - Are there DIY projects for creating engaging and interactive spaces that stimulate cat exercise?
+    - What role do vertical spaces, such as cat shelves or trees, play in promoting indoor cat exercise?
+    - How can I utilize furniture and household items to create obstacle courses for my cat's exercise?
+    - Can you recommend creative ways to incorporate climbing structures or catwalks for indoor exercise?
+    - What impact do window perches or outdoor views have on encouraging indoor cat exercise?
+    - Are there interactive wall-mounted toys or puzzles that contribute to indoor cat exercise?
+    - How can I set up designated play zones within my home to promote ongoing cat exercise?
+
+- intent: DIY_cat_toys_games
+  examples: |
+    - Are there DIY cat toys or games that encourage exercise?
+    - How can I make my own toys at home to stimulate exercise and play for my cat?
+    - Can you provide instructions for creating DIY interactive toys that promote cat exercise?
+    - What household items can be repurposed into engaging toys for cat exercise?
+    - Are there specific materials or fabrics that are safe for DIY cat toys to ensure exercise and play?
+    - How can I craft puzzle feeders or treat-dispensing toys at home to enhance cat exercise?
+    - Can you recommend DIY projects for constructing climbing structures or play areas for cat exercise?
+    - What role does the use of feathers, bells, or other sensory elements play in DIY cat toys for exercise?
+    - How can I tailor DIY toys to cater to different play preferences and exercise needs of my cat?
+    - Can you provide ideas for DIY toys that mimic natural prey movements to encourage exercise?
+
+- intent: play_session_duration
+  examples: |
+    - How long should a play session be to ensure my cat gets enough exercise?
+    - Is there a recommended duration for play sessions to meet my cat's exercise needs?
+    - What is the ideal length of time for engaging my cat in play to ensure sufficient exercise?
+    - Can you provide guidelines on the duration of interactive play sessions for optimal cat exercise?
+    - How often and for how long should I engage my cat in play to maintain their physical activity levels?
+    - Are there variations in play session durations based on my cat's age and energy level?
+    - What signs should I look for to determine if the play session duration is appropriate for my cat's exercise needs?
+    - Can you recommend a schedule for incorporating play sessions into my cat's daily routine for effective exercise?
+    - How does the type of play and intensity level influence the recommended duration of play sessions?
+
+- intent: benefits_puzzle_feeders_treat_toys
+  examples: |
+    - What are the benefits of using puzzle feeders or treat-dispensing toys for mental stimulation and physical activity?
+    - How do puzzle feeders and treat-dispensing toys contribute to my cat's mental and physical well-being?
+    - Can you explain the advantages of incorporating puzzle feeders into my cat's daily routine for mental stimulation?
+    - What role do treat-dispensing toys play in promoting physical activity and exercise for cats?
+    - How do puzzle feeders and treat-dispensing toys engage my cat's natural instincts during play?
+    - Can you provide insights into how these toys stimulate problem-solving skills and cognitive abilities in cats?
+    - Are there specific benefits of using puzzle feeders or treat-dispensing toys for indoor cats with limited exercise space?
+    - How can these toys help prevent boredom and provide mental enrichment for my cat?
+
+- intent: structured_exercise_routine
+  examples: |
+    - How can I create a structured exercise routine for my cat that fits into my daily schedule?
+    - Can you provide guidance on establishing a consistent and structured exercise plan for my cat?
+    - What steps should I take to develop a routine that ensures my cat gets enough physical activity every day?
+    - How can I balance different types of exercises within a structured routine for my cat?
+    - Can you recommend a daily schedule that incorporates play sessions and other forms of exercise for my cat?
+    - What role does consistency play in maintaining a structured exercise routine for cats?
+    - How can I adapt the routine to accommodate my cat's energy levels throughout the day?
+    - Can you provide insights into creating a flexible exercise plan that aligns with my cat's preferences and exercise needs?
+    - What considerations should I keep in mind when designing a structured routine for a multi-cat household?
+
+- intent: Assessing_dog_Enjoyment
+  examples: |
+    - How can you tell if your dog is genuinely enjoying the new toy you introduced, and what behaviors should you look for during playtime?
+    - What are some common indicators that your rabbit is having a great time during play, and how can you adjust your interactions to enhance their enjoyment?
+    - What signs should you observe to determine if your pet parrot is engaged and entertained during play, and how can you customize activities based on their individual preferences?
+    - Are there specific behaviors or cues that indicate your hamster is enjoying the play environment you've set up, and how can you modify it to suit their unique playstyle?
+    - What are some signs that your reptile is actively participating in play, and how can you design activities that align with their species-specific needs and interests?
+    - How can you recognize if your guinea pig is having a good time during playtime, and what adjustments can be made to create a more stimulating and enjoyable play experience for them?
+    - What behaviors suggest that your ferret is excited and entertained during play, and how can you tailor play sessions to cater to their energetic nature?
+    - What are the key signs that your pet bird is enjoying interactive play, and how can you create a diverse range of activities that suit their intelligence and social preferences?
+    - How can you identify if your pet fish is responding positively to enrichment activities, and what strategies can be employed to enhance their mental stimulation during playtime?
+    - What signs should you be aware of to determine if your small rodent, such as a gerbil or mouse, is enjoying playtime, and how can you provide an environment that encourages their natural behaviors?
+
+- intent: Simulating_Hunting_Behavior_for_Cats
+  examples: |
+    - In what ways can you simulate hunting behavior during play with your cat, such as using feather wands or laser pointers, to satisfy their natural instincts?
+    - How can you incorporate hunting simulations into playtime with your cat, utilizing tools like feather wands or laser pointers to fulfill their innate instincts?
+    - What are effective methods for integrating hunting-like activities into play with your cat, employing tools like feather wands or laser pointers to meet their natural needs?
+    - How do feather wands and laser pointers contribute to simulating hunting behavior in cats, and what other strategies can be employed during playtime to satisfy their instinctual urges?
+    - What steps can you take to mimic hunting behavior while playing with your cat, incorporating tools like feather wands or laser pointers to engage their natural instincts?
+    - In what ways can you cater to your cat's hunting instincts during play, utilizing items like feather wands or laser pointers to provide a satisfying and stimulating experience?
+    - How can you ensure that your cat's natural hunting instincts are fulfilled during play, incorporating tools like feather wands or laser pointers into interactive sessions?
+    - What techniques are effective in simulating hunting behavior for cats, especially when using accessories like feather wands or laser pointers to engage their instincts during playtime?
+    - In what ways can you enrich your cat's play experience by incorporating hunting-like activities, utilizing tools such as feather wands or laser pointers to meet their inherent needs?
+    - How can you create an environment that encourages your cat's natural hunting behavior during play, incorporating elements like feather wands or laser pointers for a more engaging experience?
+- intent: Introducing_Variety_in_Cat_Play_Sessions
+  examples: |
+    - How do you introduce variety into your play sessions to keep your cat entertained and prevent boredom, considering factors like changing toys, play environments, or incorporating new textures?
+    - What strategies can you employ to add variety to your cat's playtime, preventing boredom by changing toys, play environments, or incorporating new textures?
+    - In what ways can you keep your cat engaged and prevent boredom during play sessions by introducing variety, such as changing toys, play environments, or incorporating new textures?
+    - How do you ensure your cat stays entertained by introducing variety into play sessions, including elements like changing toys, play environments, or incorporating new textures?
+    - What steps can you take to prevent your cat from getting bored during playtime, and how does introducing variety through changing toys, play environments, or new textures contribute to this?
+    - How can you maintain your cat's interest and prevent boredom in play sessions by incorporating variety, such as changing toys, play environments, or introducing new textures?
+    - What considerations should be taken into account when introducing variety into your cat's play sessions to keep them entertained, including changing toys, play environments, or incorporating new textures?
+    - In what ways can you vary your cat's playtime experiences to prevent boredom, incorporating changes like different toys, play environments, or new textures?
+    - How do you adapt your cat's play sessions to include variety and prevent boredom, considering factors such as changing toys, play environments, or introducing new textures?
+    - What techniques can you use to keep your cat engaged and prevent boredom during play, including the introduction of variety through changing toys, play environments, or incorporating new textures?
+
+- intent: Introducing_Cat_to_Leash_Training
+  examples: |
+    - What are the initial steps and precautions to take when introducing a cat to leash training, and how can you make the experience positive and stress-free for your feline companion?
+    - How can you ensure a positive and stress-free experience when introducing your cat to leash training, considering the initial steps and precautions that should be taken?
+    - In what ways can you make leash training a positive and stress-free experience for your cat, starting with the initial steps and precautions during the introduction?
+    - What precautions should you consider and what initial steps should be taken to make leash training a positive and stress-free experience for your cat?
+    - How do you introduce a cat to leash training, and what precautions can be taken to ensure a positive and stress-free experience for your feline companion?
+    - What measures should be taken in the initial stages of leash training to ensure a positive and stress-free experience for your cat, and what precautions are important to consider?
+    - In what ways can you make leash training enjoyable and stress-free for your cat, starting with the initial steps and taking necessary precautions?
+    - What are the key precautions and initial steps to consider when introducing a cat to leash training, and how can you create a positive and stress-free environment for your feline companion?
+    - How can you set the stage for a positive and stress-free leash training experience for your cat, considering the initial steps and precautions that should be implemented?
+    - What initial steps should you follow and precautions should you take when introducing your cat to leash training to ensure a positive and stress-free experience?
+- intent: Readiness_for_Outdoor_Adventures_with_Cats
+  examples: |
+    - What are some common signs that your cat is ready for outdoor adventures, and how can you gradually acclimate them to the sights, sounds, and sensations of the outside environment?
+    - How can you determine if your cat is ready for outdoor adventures, and what steps should you take to gradually acclimate them to the sights, sounds, and sensations of the outside environment?
+    - What signs indicate that your cat is ready for outdoor exploration, and what gradual steps can you take to acclimate them to the sights, sounds, and sensations of the outside environment?
+    - In what ways can you recognize if your cat is ready for outdoor adventures, and how can you slowly introduce them to the sights, sounds, and sensations of the outside environment?
+    - What are the common signs that your cat is prepared for outdoor adventures, and how can you ease them into the sights, sounds, and sensations of the outside environment in a gradual manner?
+    - How can you assess your cat's readiness for outdoor activities, and what techniques can you use to gradually acclimate them to the sights, sounds, and sensations of the outside environment?
+    - What behavioral cues indicate that your cat is ready for outdoor adventures, and what gradual steps can you take to help them adjust to the sights, sounds, and sensations of the outside environment?
+    - In what ways can you tell if your cat is prepared for outdoor exploration, and how can you systematically acclimate them to the sights, sounds, and sensations of the outside environment?
+    - What are the indicators that your cat is ready for outdoor adventures, and how can you carefully introduce them to the sights, sounds, and sensations of the outside environment over time?
+    - How can you identify if your cat is ready for outdoor activities, and what gradual methods can you employ to acclimate them to the sights, sounds, and sensations of the outside environment?
+- intent: Choosing_Suitable_Walking_Routes_for_Cats
+  examples: |
+    - How can you choose suitable walking routes for your cat, taking into consideration their individual preferences, safety, and exposure to potential hazards?
+    - In what ways can you select appropriate walking routes for your cat, considering factors like their individual preferences, safety, and exposure to potential hazards?
+    - What considerations should be taken into account when choosing walking routes for your cat, with a focus on their individual preferences, safety, and avoiding potential hazards?
+    - How do you ensure that the walking routes for your cat are suitable, considering their individual preferences, safety, and minimizing exposure to potential hazards?
+    - What steps can you take to choose walking routes that cater to your cat's individual preferences, prioritize safety, and minimize exposure to potential hazards?
+    - How can you tailor walking routes for your cat based on their individual preferences, safety requirements, and avoidance of potential hazards?
+    - What factors should you consider when selecting walking routes for your cat, emphasizing their individual preferences, safety, and mitigating potential hazards?
+    - In what ways can you evaluate and choose suitable walking routes for your cat, considering their individual preferences, safety concerns, and potential hazards?
+    - What precautions should you take when choosing walking routes for your cat to ensure they align with their individual preferences, safety, and minimize exposure to potential hazards?
+    - How can you customize walking routes for your cat, considering their individual preferences, safety measures, and minimizing exposure to potential hazards?
+- intent: Training_Techniques_for_Leash_Walking_and_Handling_Anxiety
+  examples: |
+    - What training techniques can be employed to teach your cat to walk beside you on a leash, and how do you handle situations where your cat may become startled or anxious during a walk?
+    - How can you train your cat to walk beside you on a leash, and what techniques are effective in handling situations where your cat becomes startled or anxious during a walk?
+    - In what ways can you teach your cat to walk beside you on a leash using training techniques, and how do you handle instances of your cat becoming startled or anxious during a walk?
+    - What training methods are successful in teaching cats to walk beside you on a leash, and how should you handle situations where your cat becomes startled or anxious during a walk?
+    - How do you employ training techniques to teach your cat to walk beside you on a leash, and what strategies can be used to manage situations where your cat may become startled or anxious during a walk?
+    - What are the effective training techniques for teaching your cat to walk on a leash beside you, and how should you address situations where your cat may become startled or anxious during a walk?
+    - In what ways can you use training techniques to encourage your cat to walk beside you on a leash, and what steps should you take when your cat becomes startled or anxious during a walk?
+    - How can you train your cat for leash walking, and what techniques are helpful in handling situations where your cat may become startled or anxious during a walk?
+    - What training strategies can be employed to teach your cat to walk on a leash beside you, and how should you manage situations where your cat may become startled or anxious during a walk?
+    - How do you use training techniques to encourage your cat to walk on a leash beside you, and what steps can be taken to address situations where your cat may become startled or anxious during a walk?
+- intent: Walking_a_Cat
+  examples: |
+    - How do I walk my cat?
+    - What are the steps to walk my cat on a leash?
+    - Can you provide guidance on walking my cat?
+    - How should I go about walking my cat safely?
+    - What is the process for leash walking my cat?
+    - Are there specific tips for walking a cat on a leash?
+    - How do I introduce my cat to walking on a leash?
+    - Can you offer advice on the proper way to walk my cat?
+    - What steps should I follow when walking my cat outside?
+    - Are there specific techniques for leash training and walking my cat?
+
+- intent: Feeding_a_Cat
+  examples: |
+    - How should I feed my cat?
+    - Can you provide guidance on the proper way to feed a cat?
+    - What are the steps for feeding my cat a balanced diet?
+    - How much and how often should I feed my cat?
+    - What type of food is suitable for feeding my cat?
+    - Are there specific feeding schedules I should follow for my cat?
+    - Can you offer advice on introducing new foods to my cat's diet?
+    - What precautions should I take when feeding my cat?
+    - How do I handle feeding routines for multiple cats in the same household?
+    - Are there guidelines for feeding treats to my cat?
+
+- intent: Exercising_a_Cat
+  examples: |
+    - How should I exercise my cat?
+    - Can you provide tips on engaging my cat in physical activity?
+    - What are effective ways to keep my cat active and fit?
+    - Are there specific toys or activities for exercising my cat indoors?
+    - How often and for how long should I exercise my cat?
+    - Can you suggest interactive games for exercising my cat?
+    - What outdoor activities are suitable for exercising my cat?
+    - Are there considerations for exercising senior or less active cats?
+    - How do I create a stimulating environment for my cat's exercise?
+    - Can you offer guidance on transitioning my indoor cat to more physical activity?
+
+- intent: Playing_with_a_Cat
+  examples: |
+    - How should I play with my cat?
+    - Can you provide tips on engaging my cat in playtime?
+    - What are effective ways to keep my cat entertained during play?
+    - Are there specific toys or games my cat may enjoy?
+    - How often and for how long should I play with my cat?
+    - Can you suggest interactive games for playtime with my cat?
+    - What considerations should I keep in mind while playing with my cat?
+    - How do I recognize when my cat is in the mood for play?
+    - Are there techniques for playing with shy or less active cats?
+    - Can you offer guidance on introducing variety into play sessions with my cat?
+
+- intent: Training_a_Cat
+  examples: |
+    - How should I train my cat?
+    - Can you provide tips on effective cat training techniques?
+    - What are the key principles for training my cat?
+    - Are there specific commands or behaviors I can teach my cat?
+    - How do I use positive reinforcement in training my cat?
+    - Can you offer guidance on clicker training for cats?
+    - What should I consider when training a kitten versus an adult cat?
+    - How often and for how long should I train my cat?
+    - Are there challenges or common issues in cat training I should be aware of?
+    - Can you suggest resources for further learning about cat training?
+
+- intent: inquire_daily_dog_food_amount
+  examples: |
+    - How much should I feed my dog daily?
+    - Can you provide guidelines on the daily food amount for my dog?
+    - What is the recommended daily food intake for my dog?
+    - How do I determine the right amount of food for my dog?
+    - Are there specific feeding guidelines for different dog breeds?
+    - Can you suggest the appropriate daily feeding portions for my dog's size?
+    - What factors should I consider when determining my dog's daily food amount?
+    - How often should I adjust my dog's daily food intake?
+    - Should I consider my dog's activity level when determining the daily food amount?
+    - Can you recommend resources for learning more about daily dog food requirements?
+
+- intent: inquire_feeding_guidelines_dogs
+  examples: |
+    - What are the general feeding guidelines for dogs?
+    - Can you provide information on how to establish a feeding routine for my dog?
+    - Are there specific mealtime practices I should follow for my dog's well-being?
+    - How can I create a balanced and healthy feeding schedule for my dog?
+    - Can you offer tips on setting up a feeding routine for puppies?
+    - What are the key principles for maintaining a consistent feeding schedule for dogs?
+    - Should I consider free-feeding or scheduled meals for my dog?
+    - Are there specific feeding guidelines for different life stages of dogs?
+    - How do I adapt feeding guidelines for senior dogs?
+    - Can you recommend resources for further understanding dog feeding guidelines?
+
+- intent: inquire_dog_food_type
+  examples: |
+    - What type of dog food is recommended for my pet?
+    - Can you provide information on choosing the right dog food for my dog's breed?
+    - Are there specific dietary requirements for different dog breeds?
+    - How do I determine the best dog food for my dog's age and size?
+    - Are there particular ingredients I should look for in dog food?
+    - Can you offer guidance on selecting between dry and wet dog food?
+    - What considerations should I keep in mind when choosing a dog food brand?
+    - Are there specific dietary restrictions for dogs with allergies or sensitivities?
+    - How often should I change my dog's food type?
+    - Can you suggest resources for learning more about dog food types?
+
+- intent: determine_dog_portion_size
+  examples: |
+    - How can I determine the right portion size for my dog?
+    - Can you provide guidance on portion control for dogs?
+    - What factors should I consider when determining my dog's portion size?
+    - Is there a formula for calculating the ideal portion size for my dog?
+    - How does the dog's weight and activity level affect portion size?
+    - Are there specific guidelines for portion size based on the dog's age?
+    - Can you offer tips on adjusting portion sizes for senior dogs?
+    - Should I consult with a vet to determine my dog's portion size?
+    - Can you recommend resources for understanding portion sizes for dogs?
+
+- intent: inquire_feeding_human_food_dogs
+  examples: |
+    - Is it safe to feed my dog human food?
+    - What human foods can I share with my dog?
+    - Are there specific human foods that are toxic to dogs?
+    - How should I introduce human food into my dog's diet?
+    - Can you provide a list of human foods that dogs should avoid?
+    - What precautions should I take when feeding my dog human food?
+    - Are there benefits to incorporating human food into my dog's diet?
+    - Should I consider a homemade diet for my dog using human food?
+    - Can you recommend resources for learning about feeding dogs human food?
+
+- intent: inquire_senior_dog_diet
+  examples: |
+    - What should I consider when planning a diet for my senior dog?
+    - Are there specific nutritional requirements for senior dogs?
+    - How does a senior dog's diet differ from that of a younger dog?
+    - Can you provide tips on maintaining a healthy diet for aging dogs?
+    - Should I consider special supplements for my senior dog's diet?
+    - What changes should I make to my senior dog's diet to address health issues?
+    - Are there common dietary challenges for senior dogs?
+    - Can you recommend resources for understanding and planning senior dog diets?
+
+- intent: maintain_healthy_weight_dogs
+  examples: |
+    - How can I help my dog maintain a healthy weight?
+    - Are there specific diets for weight management in dogs?
+    - What factors contribute to a dog's weight gain or loss?
+    - Can you provide tips on controlling my dog's calorie intake?
+    - How does exercise play a role in maintaining a healthy weight for my dog?
+    - What should I consider if my dog is overweight or underweight?
+    - Are there health risks associated with obesity in dogs?
+    - Can you recommend resources for managing a dog's weight and nutrition?
+
+- intent: transition_dog_food
+  examples: |
+    - How do I transition my dog to a new type of food?
+    - Are there guidelines for smoothly changing my dog's diet?
+    - What is the best way to switch my dog from puppy to adult food?
+    - Can you provide a step-by-step process for transitioning dog food?
+    - How long should the transition period last when changing dog food?
+    - Are there common issues during food transitions for dogs?
+    - Should I consult with a vet before changing my dog's food?
+    - Can you recommend resources for learning about transitioning dog food?
+
+- intent: suggest_dog_treats
+  examples: |
+    - What are healthy treats for my dog?
+    - Can you recommend tasty and nutritious treats for dogs?
+    - How often should I give treats to my dog?
+    - Are there specific treats for training purposes?
+    - Can you suggest homemade treat recipes for dogs?
+    - What should I avoid when choosing treats for my dog?
+    - Are dental treats beneficial for my dog's oral health?
+    - Can you recommend resources for finding high-quality dog treats?
+
+- intent: consider_dog_diet_allergies
+  examples: |
+    - How can I determine if my dog has food allergies?
+    - What are common signs of food allergies in dogs?
+    - Can you provide information on hypoallergenic dog diets?
+    - How should I conduct an elimination diet for my dog?
+    - Are there specific ingredients to avoid for dogs with allergies?
+    - Can you recommend resources for understanding and managing dog food allergies?
+
+- intent: determine_dog_overweight
+  examples: |
+    - How can I tell if my dog is overweight?
+    - What are the health risks of obesity in dogs?
+    - Can you provide guidelines for assessing my dog's body condition?
+    - What steps can I take to help my overweight dog lose weight?
+    - Are there specific diets or feeding practices for overweight dogs?
+    - Can you recommend resources for addressing dog obesity?
+
+- intent: signs_dog_inadequate_nutrition
+  examples: |
+    - What are the signs of inadequate nutrition in dogs?
+    - How can I tell if my dog is not getting the right nutrients?
+    - Are there behavioral indicators of nutritional deficiencies in dogs?
+    - What steps should I take if I suspect my dog has nutritional issues?
+    - Can you provide information on the importance of a balanced diet for dogs?
+    - Can you recommend resources for understanding signs of inadequate nutrition in dogs?
+
+- intent: importance_water_dog_diet
+  examples: |
+    - How important is water in my dog's diet?
+    - What are the hydration needs for dogs?
+    - Can you provide tips on ensuring my dog stays adequately hydrated?
+    - Are there signs of dehydration in dogs that I should be aware of?
+    - How does water intake relate to the type of dog food my pet consumes?
+    - Can you recommend resources for understanding the importance of water in a dog's diet?
+
+- intent: dog_diet_supplements_vitamins
+  examples: |
+    - Should I give my dog dietary supplements or vitamins?
+    - What are the benefits of providing supplements to my dog?
+    - Can you recommend specific vitamins or minerals for dogs?
+    - How do I know if my dog needs dietary supplements?
+    - Are there potential risks associated with dog dietary supplements?
+    - Can you suggest resources for learning about dog diet supplements and vitamins?
+
+- intent: dog_feeding_impact_behavior
+  examples: |
+    - Can my dog's behavior be influenced by its diet?
+    - Are there connections between diet and a dog's temperament?
+    - How does nutrition impact a dog's energy levels and mood?
+    - Can you provide information on the behavioral effects of specific nutrients?
+    - What should I consider if my dog exhibits changes in behavior related to diet?
+    - Can you recommend resources for understanding the link between diet and dog behavior?
+
+- intent: dog_refuses_to_eat
+  examples: |
+    - What should I do if my dog refuses to eat?
+    - Are there common reasons why dogs may lose their appetite?
+    - How long can a dog go without eating before it becomes a concern?
+    - Can you provide tips on encouraging a picky eater to consume its food?
+    - When should I seek veterinary advice for a dog that won't eat?
+    - Can you recommend resources for dealing with dogs that refuse to eat?
+
+- intent: outdoor_dogs_nutritional_needs
+  examples: |
+    - Do outdoor dogs have different nutritional requirements?
+    - How does exposure to the elements impact a dog's diet?
+    - Can you provide information on feeding dogs that spend most of their time outdoors?
+    - Are there specific considerations for outdoor dogs in different climates?
+    - How should I adjust my outdoor dog's diet during extreme weather conditions?
+    - Can you recommend resources for understanding the nutritional needs of outdoor dogs?
+
+- intent: changing_dog_food_variety
+  examples: |
+    - Is it okay to change my dog's food variety frequently?
+    - Can you provide guidelines on introducing variety into my dog's diet?
+    - Are there benefits to rotating between different dog food brands?
+    - How does changing the protein source in dog food affect my pet?
+    - Can you offer tips on transitioning between different types of dog food?
+    - What should I consider when experimenting with different flavors for my dog?
+    - Can you recommend resources for learning about changing dog food variety?
+
+- intent: homemade_dog_food_safety
+  examples: |
+    - Is it safe to prepare homemade food for my dog?
+    - What precautions should I take when making homemade dog food?
+    - Can you provide guidelines on creating balanced homemade meals for dogs?
+    - Are there specific ingredients that are unsafe for dogs in homemade meals?
+    - How can I ensure that my homemade dog food meets nutritional requirements?
+    - Can you recommend resources for safely preparing homemade dog food?
+
+- intent: dog_toys_engagement
+  examples: |
+    - What types of toys are suitable for engaging my dog?
+    - How do I choose toys that match my dog's play style?
+    - Can you recommend interactive toys for mental stimulation in dogs?
+    - Are there toys that can help reduce dog anxiety or boredom?
+    - How often should I rotate my dog's toys to keep them interested?
+    - Can you suggest resources for finding the best toys for dog engagement?
+
+- intent: dog_breeds_exercise_requirements
+  examples: |
+    - Do different dog breeds have varying exercise needs?
+    - How do I determine the appropriate exercise routine for my dog's breed?
+    - Can you provide information on the energy levels of specific dog breeds?
+    - Are there breeds that require more mental stimulation than physical exercise?
+    - What activities are suitable for high-energy dog breeds?
+    - Can you recommend resources for understanding exercise requirements based on dog breeds?
+
+- intent: dog_stimulating_environment
+  examples: |
+    - How can I create a stimulating environment for my dog at home?
+    - Are there ways to enrich my dog's living space for mental stimulation?
+    - Can you suggest interactive toys or puzzles for environmental enrichment?
+    - What role does a stimulating environment play in a dog's well-being?
+    - Are there specific considerations for indoor versus outdoor environments?
+    - Can you recommend resources for designing a stimulating environment for dogs?
+
+- intent: overweight_dogs_exercise
+  examples: |
+    - What exercise routines are suitable for overweight dogs?
+    - How can I gradually introduce exercise for a sedentary or obese dog?
+    - Are there low-impact exercises for dogs with weight issues or joint problems?
+    - Can you provide tips on monitoring a dog's exercise tolerance during weight loss?
+    - What role does diet play in conjunction with exercise for overweight dogs?
+    - Can you recommend resources for managing exercise for overweight dogs?
+
+- intent: outdoor_exercises_dogs
+  examples: |
+    - What outdoor exercises are beneficial for dogs?
+    - How do I ensure my dog gets enough exercise during outdoor activities?
+    - Can you provide information on off-leash activities for dogs in open spaces?
+    - What safety precautions should I take during outdoor exercises with my dog?
+    - Are there specific considerations for different terrains during outdoor activities?
+    - Can you recommend resources for planning outdoor exercises for dogs?
+
+- intent: age_related_exercise_considerations_dogs
+  examples: |
+    - How does a dog's exercise needs change with age?
+    - Are there specific considerations for exercising puppies?
+    - What adjustments should I make to my senior dog's exercise routine?
+    - Can you provide guidelines for age-appropriate activities for dogs?
+    - How does age impact a dog's tolerance for certain types of exercises?
+    - Can you recommend resources for understanding age-related exercise considerations in dogs?
+
+- intent: dog_training_exercise_equipment
+  examples: |
+    - What equipment is essential for training a dog through exercise?
+    - Can you provide information on using agility equipment for dog training?
+    - Are there specific tools for obedience training exercises with dogs?
+    - How do I choose the right exercise equipment based on my dog's breed?
+    - Can you recommend resources for purchasing or creating exercise equipment for dogs?
+
+- intent: dog_diet_and_exercise
+  examples: |
+    - How does a dog's diet impact its exercise performance?
+    - Can you provide information on nutrition for active or working dogs?
+    - Are there specific dietary requirements for dogs engaged in intense exercise?
+    - How should I adjust my dog's diet to support increased physical activity?
+    - Can you recommend resources for understanding the relationship between diet and exercise in dogs?
+
+- intent: dog_health_conditions_and_exercise
+  examples: |
+    - How does a dog's health condition affect its ability to exercise?
+    - Can you provide guidelines for exercising a dog with chronic health issues?
+    - What precautions should I take when exercising a dog with physical limitations?
+    - Are there specific exercises beneficial for dogs with certain health conditions?
+    - How do I adapt my dog's exercise routine if it has arthritis or joint problems?
+    - Can you recommend resources for understanding exercise considerations for dogs with health conditions?
+
+- intent: exercise_tips_senior_dogs
+  examples: |
+    - What are some exercise tips for senior dogs?
+    - How do I adapt the exercise routine for an aging dog?
+    - Can you provide information on low-impact exercises for senior dogs?
+    - What signs should I watch for during exercise with an older dog?
+    - Are there specific considerations for maintaining joint health in senior dogs?
+    - Can you recommend resources for exercising and caring for senior dogs?
+
+- intent: creative_indoor_dog_exercise
+  examples: |
+    - How can I creatively exercise my dog indoors?
+    - Can you provide ideas for indoor games that promote physical activity?
+    - Are there DIY agility courses or obstacle courses for indoor use?
+    - What role do mental stimulation and physical exercise play in indoor activities?
+    - Can you recommend resources for creating a stimulating indoor exercise environment for dogs?
+
+- intent: DIY_dog_toys_games
+  examples: |
+    - How can I make DIY toys for my dog?
+    - Can you provide instructions for creating homemade games for dogs?
+    - What household items can be repurposed into dog toys?
+    - Are there specific safety considerations for DIY dog toys?
+    - How do I engage my dog in interactive play using homemade toys?
+    - Can you recommend resources for making DIY toys and games for dogs?
+
+- intent: play_session_duration_dogs
+  examples: |
+    - How long should play sessions last for my dog?
+    - Can you provide guidelines on the optimal duration for dog playtime?
+    - Are there signs that indicate when my dog is tired during play sessions?
+    - What role does age and breed play in determining play session duration?
+    - Can you suggest resources for understanding the appropriate duration for dog play sessions?
+
+- intent: benefits_puzzle_feeders_treat_toys_dogs
+  examples: |
+    - What are the benefits of using puzzle feeders for dogs?
+    - Can you provide information on incorporating treat-dispensing toys into a dog's routine?
+    - How do puzzle feeders and treat toys promote mental stimulation in dogs?
+    - Are there specific puzzle feeders suitable for different dog sizes and breeds?
+    - Can you recommend resources for purchasing or creating puzzle feeders and treat toys for dogs?
+
+- intent: structured_exercise_routine_dogs
+  examples: |
+    - How can I create a structured exercise routine for my dog?
+    - Can you provide a sample weekly exercise plan for dogs?
+    - What elements should be included in a well-rounded exercise routine for dogs?
+    - Are there guidelines for balancing different types of exercises throughout the week?
+    - Can you recommend resources for developing a structured exercise routine for dogs?
+
+- intent: Assessing_Pet_Enjoyment
+  examples: |
+    - How do I assess if my dog enjoys a particular activity or toy?
+    - Can you provide tips on understanding my dog's preferences during playtime?
+    - What signs indicate that my dog is engaged and enjoying a play session?
+    - How can I tailor activities to suit my dog's individual preferences?
+    - Can you recommend resources for assessing and enhancing my dog's enjoyment during play?
+
+- intent: Simulating_Hunting_Behavior_for_Dogs
+  examples: |
+    - How can I simulate hunting behavior for my dog indoors?
+    - Can you provide ideas for games that tap into a dog's natural hunting instincts?
+    - What toys or activities mimic hunting behavior for dogs?
+    - How does simulating hunting behavior contribute to a dog's mental and physical well-being?
+    - Can you recommend resources for creating activities that simulate hunting for dogs?
+
+- intent: Introducing_Variety_in_Dog_Play_Sessions
+  examples: |
+    - Why is it important to introduce variety in dog play sessions?
+    - Can you provide ideas for keeping playtime exciting and engaging for my dog?
+    - What are the benefits of rotating toys and activities during play sessions?
+    - How often should I introduce new elements to keep play sessions interesting?
+    - Can you recommend resources for adding variety to dog play sessions?
+
+- intent: Introducing_Dog_to_Leash_Training
+  examples: |
+    - How do I introduce my dog to leash training?
+    - Can you provide a step-by-step guide for leash training a dog?
+    - What equipment is necessary for leash training?
+    - How can I address common challenges during the leash training process?
+    - Can you recommend resources for mastering leash training techniques?
+
+- intent: Readiness_for_Outdoor_Adventures_with_Dogs
+  examples: |
+    - How do I assess if my dog is ready for outdoor adventures?
+    - Can you provide a checklist for ensuring my dog's readiness for outdoor activities?
+    - What training is essential before embarking on outdoor adventures with a dog?
+    - How can I prepare my dog for different environments during outdoor excursions?
+    - Can you recommend resources for planning safe and enjoyable outdoor adventures with dogs?
+
+- intent: Choosing_Suitable_Walking_Routes_for_Dogs
+  examples: |
+    - How do I choose suitable walking routes for my dog?
+    - Can you provide tips on selecting safe and enjoyable paths for dog walks?
+    - What factors should I consider when planning walking routes based on my dog's needs?
+    - How does the environment impact the walking experience for dogs?
+    - Can you recommend resources for finding dog-friendly walking routes?
+
+- intent: Training_Techniques_for_Leash_Walking_and_Handling_Anxiety_dogs
+  examples: |
+    - What training techniques are effective for leash walking?
+    - Can you provide guidance on handling leash-related anxiety in dogs?
+    - How can I teach my dog to walk calmly on a leash without pulling?
+    - What should I do if my dog exhibits anxiety or fear during leash walks?
+    - Can you recommend resources for mastering leash walking techniques and addressing anxiety?
+
+- intent: Walking_a_Dog
+  examples: |
+    - How often should I walk my dog?
+    - What is the recommended duration for a dog walk?
+    - Are there specific considerations for different dog breeds when walking?
+    - How does a dog's age influence the frequency and length of walks?
+    - Can you provide tips on making dog walks enjoyable for both the pet and owner?
+    - Can you recommend resources for understanding the importance of regular dog walks?
+
+- intent: Feeding_a_Dog
+  examples: |
+    - What is the best feeding schedule for my dog?
+    - How do I establish a consistent feeding routine for my dog?
+    - Can you provide tips on portion control and meal frequency for dogs?
+    - What considerations should I keep in mind when selecting dog food?
+    - How does a dog's age and size impact its nutritional needs?
+    - Can you recommend resources for learning about optimal feeding practices for dogs?
+
+- intent: Exercising_a_Dog
+  examples: |
+    - How often should I exercise my dog?
+    - What are the key components of a well-rounded exercise routine for dogs?
+    - Can you provide guidance on tailoring exercise to a dog's breed and age?
+    - What signs indicate that my dog needs more or less exercise?
+    - How does the weather impact outdoor exercise for dogs?
+    - Can you recommend resources for creating a personalized exercise plan for dogs?
+
+- intent: Playing_with_a_Dog
+  examples: |
+    - What are some fun games to play with my dog?
+    - How can I engage my dog in interactive playtime?
+    - Can you provide ideas for both indoor and outdoor play activities?
+    - What toys are suitable for different types of play with dogs?
+    - How does play contribute to a dog's overall well-being?
+    - Can you recommend resources for discovering new and engaging activities for dogs?
+
+- intent: Training_a_Dog
+  examples: |
+    - How should I train my dog?
+    - Can you provide tips on effective dog training techniques?
+    - What are the key principles for training my dog?
+    - Are there specific commands or behaviors I can teach my dog?
+    - How do I use positive reinforcement in training my dog?
+    - Can you offer guidance on clicker training for dogs?
+    - What should I consider when training a puppy versus an adult dog?
+    - How often and for how long should I train my dog?
+    - Are there challenges or common issues in dog training I should be aware of?
+    - Can you suggest resources for further learning about dog training?
+

@@ -1,0 +1,470 @@
+version: "3.1"
+
+stories:
+
+- story: happy path
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- story: Q1
+  steps:
+  - intent: inquire_daily_cat_food_amount
+  - action: utter_Q1
+
+- story: Q2
+  steps:
+  - intent: inquire_feeding_guidelines
+  - action: utter_Q2
+
+- story: Q3
+  steps:
+  - intent: inquire_cat_food_type
+  - action: utter_Q3
+
+- story: Q4
+  steps:
+  - intent: determine_cat_portion_size
+  - action: utter_Q4
+
+- story: Q5
+  steps:
+  - intent: inquire_feeding_human_food
+  - action: utter_Q5
+
+- story: Q6
+  steps:
+  - intent: inquire_senior_cat_diet
+  - action: utter_Q6
+
+- story: Q7
+  steps:
+  - intent: maintain_healthy_weight
+  - action: utter_Q7
+
+
+- story: Q9
+  steps:
+  - intent: transition_cat_food
+  - action: utter_Q9
+
+- story: Q10
+  steps:
+  - intent: suggest_cat_treats
+  - action: utter_Q10
+
+- story: Q11
+  steps:
+  - intent: consider_cat_diet_allergies
+  - action: utter_Q11
+
+- story: Q12
+  steps:
+  - intent: determine_cat_overweight
+  - action: utter_Q12
+
+- story: Q13
+  steps:
+  - intent: signs_cat_inadequate_nutrition
+  - action: utter_Q13
+
+- story: Q14
+  steps:
+  - intent: importance_water_cat_diet
+  - action: utter_Q14
+
+- story: Q15
+  steps:
+  - intent: cat_diet_supplements_vitamins
+  - action: utter_Q15
+
+- story: Q16
+  steps:
+  - intent: cat_feeding_impact_behavior
+  - action: utter_Q16
+
+- story: Q17
+  steps:
+  - intent: cat_refuses_to_eat
+  - action: utter_Q17
+
+- story: Q18
+  steps:
+  - intent: outdoor_cats_nutritional_needs
+  - action: utter_Q18
+
+- story: Q19
+  steps:
+  - intent: changing_cat_food_variety
+  - action: utter_Q19
+
+- story: Q20
+  steps:
+  - intent: homemade_cat_food_safety
+  - action: utter_Q20
+
+- story: Q21
+  steps:
+    - intent: cat_toys_engagement
+    - action: utter_Q21
+
+- story: Q22
+  steps:
+    - intent: cat_breeds_exercise_requirements
+    - action: utter_Q22
+
+- story: Q23
+  steps:
+    - intent: cat_stimulating_environment
+    - action: utter_Q23
+
+- story: Q24
+  steps:
+    - intent: overweight_cats_exercise
+    - action: utter_Q24
+
+- story: Q25
+  steps:
+    - intent: outdoor_exercises_cats
+    - action: utter_Q25
+
+- story: Q26
+  steps:
+    - intent: age_related_exercise_considerations
+    - action: utter_Q26
+
+- story: Q27
+  steps:
+    - intent: cat_training_exercise_equipment
+    - action: utter_Q27
+
+- story: Q28
+  steps:
+    - intent: cat_diet_and_exercise
+    - action: utter_Q28
+
+- story: Q29
+  steps:
+    - intent: cat_health_conditions_and_exercise
+    - action: utter_Q29
+
+- story: Q30
+  steps:
+    - intent: exercise_tips_senior_cats
+    - action: utter_Q30
+
+- story: Q31
+  steps:
+    - intent: creative_indoor_cat_exercise
+    - action: utter_Q31
+
+- story: Q32
+  steps:
+    - intent: DIY_cat_toys_games
+    - action: utter_Q32
+
+- story: Q33
+  steps:
+    - intent: play_session_duration
+    - action: utter_Q33
+
+- story: Q34
+  steps:
+    - intent: benefits_puzzle_feeders_treat_toys
+    - action: utter_Q34
+
+- story: Q35
+  steps:
+    - intent: structured_exercise_routine
+    - action: utter_Q35
+
+- story: Q36
+  steps:
+  - intent: Assessing_Pet_Enjoyment
+  - action: utter_Q36
+
+- story: Q37
+  steps:
+  - intent: Simulating_Hunting_Behavior_for_Cats
+  - action: utter_Q37
+
+- story: Q38
+  steps:
+  - intent: Introducing_Variety_in_Cat_Play_Sessions
+  - action: utter_Q38
+
+- story: Q39
+  steps:
+  - intent: Introducing_Cat_to_Leash_Training
+  - action: utter_Q39
+
+- story: Q40
+  steps:
+  - intent: Readiness_for_Outdoor_Adventures_with_Cats
+  - action: utter_Q40
+
+- story: Q41
+  steps:
+  - intent: Choosing_Suitable_Walking_Routes_for_Cats
+  - action: utter_Q41
+
+- story: Q42
+  steps:
+  - intent: Training_Techniques_for_Leash_Walking_and_Handling_Anxiety
+  - action: utter_Q42
+
+- story: Q43
+  steps:
+  - intent: Walking_a_Cat
+  - action: utter_Q43
+
+- story: Q44
+  steps:
+  - intent: Feeding_a_Cat
+  - action: utter_Q44
+
+- story: Q45
+  steps:
+  - intent: Exercising_a_Cat
+  - action: utter_Q45
+
+- story: Q46
+  steps:
+  - intent: Playing_with_a_Cat
+  - action: utter_Q46
+
+- story: Q47
+  steps:
+  - intent: Training_a_Cat
+  - action: utter_Q47
+
+
+- story: Q48
+  steps:
+  - intent: inquire_daily_dog_food_amount
+  - action: utter_Q48
+
+- story: Q49
+  steps:
+  - intent: inquire_feeding_guidelines_dogs
+  - action: utter_Q49
+
+- story: Q50
+  steps:
+  - intent: inquire_dog_food_type
+  - action: utter_Q50
+
+- story: Q51
+  steps:
+  - intent: determine_dog_portion_size
+  - action: utter_Q51
+
+- story: Q52
+  steps:
+  - intent: inquire_feeding_human_food_dogs
+  - action: utter_Q52
+
+- story: Q53
+  steps:
+  - intent: inquire_senior_dog_diet
+  - action: utter_Q53
+
+- story: Q54
+  steps:
+  - intent: maintain_healthy_weight_dogs
+  - action: utter_Q54
+
+- story: Q55
+  steps:
+  - intent: transition_dog_food
+  - action: utter_Q55
+
+- story: Q56
+  steps:
+  - intent: suggest_dog_treats
+  - action: utter_Q56
+
+- story: Q57
+  steps:
+  - intent: consider_dog_diet_allergies
+  - action: utter_Q57
+
+- story: Q58
+  steps:
+  - intent: determine_dog_overweight
+  - action: utter_Q58
+
+- story: Q59
+  steps:
+  - intent: signs_dog_inadequate_nutrition
+  - action: utter_Q59
+
+- story: Q60
+  steps:
+  - intent: importance_water_dog_diet
+  - action: utter_Q60
+
+- story: Q61
+  steps:
+  - intent: dog_diet_supplements_vitamins
+  - action: utter_Q61
+
+- story: Q62
+  steps:
+  - intent: dog_feeding_impact_behavior
+  - action: utter_Q62
+
+- story: Q63
+  steps:
+  - intent: dog_refuses_to_eat
+  - action: utter_Q63
+
+- story: Q64
+  steps:
+  - intent: outdoor_dogs_nutritional_needs
+  - action: utter_Q64
+
+- story: Q65
+  steps:
+  - intent: changing_dog_food_variety
+  - action: utter_Q65
+
+- story: Q66
+  steps:
+  - intent: homemade_dog_food_safety
+  - action: utter_Q66
+
+- story: Q67
+  steps:
+  - intent: dog_toys_engagement
+  - action: utter_Q67
+
+- story: Q68
+  steps:
+  - intent: dog_breeds_exercise_requirements
+  - action: utter_Q68
+
+- story: Q69
+  steps:
+  - intent: dog_stimulating_environment
+  - action: utter_Q69
+
+- story: Q70
+  steps:
+  - intent: overweight_dogs_exercise
+  - action: utter_Q70
+
+- story: Q71
+  steps:
+  - intent: outdoor_exercises_dogs
+  - action: utter_Q71
+
+- story: Q72
+  steps:
+  - intent: age_related_exercise_considerations_dogs
+  - action: utter_Q72
+
+- story: Q73
+  steps:
+  - intent: dog_training_exercise_equipment
+  - action: utter_Q73
+
+- story: Q74
+  steps:
+  - intent: dog_diet_and_exercise
+  - action: utter_Q74
+
+- story: Q75
+  steps:
+  - intent: dog_health_conditions_and_exercise
+  - action: utter_Q75
+
+- story: Q76
+  steps:
+  - intent: exercise_tips_senior_dogs
+  - action: utter_Q76
+
+- story: Q77
+  steps:
+  - intent: creative_indoor_dog_exercise
+  - action: utter_Q77
+
+- story: Q78
+  steps:
+  - intent: DIY_dog_toys_games
+  - action: utter_Q78
+
+- story: Q79
+  steps:
+  - intent: play_session_duration_dogs
+  - action: utter_Q79
+
+- story: Q80
+  steps:
+  - intent: benefits_puzzle_feeders_treat_toys_dogs
+  - action: utter_Q80
+
+- story: Q81
+  steps:
+  - intent: structured_exercise_routine_dogs
+  - action: utter_Q81
+
+- story: Q82
+  steps:
+  - intent: Assessing_dog_Enjoyment
+  - action: utter_Q82
+
+- story: Q83
+  steps:
+  - intent: Simulating_Hunting_Behavior_for_Dogs
+  - action: utter_Q83
+
+- story: Q84
+  steps:
+  - intent: Introducing_Variety_in_Dog_Play_Sessions
+  - action: utter_Q84
+
+- story: Q85
+  steps:
+  - intent: Introducing_Dog_to_Leash_Training
+  - action: utter_Q85
+
+- story: Q86
+  steps:
+  - intent: Readiness_for_Outdoor_Adventures_with_Dogs
+  - action: utter_Q86
+
+- story: Q87
+  steps:
+  - intent: Choosing_Suitable_Walking_Routes_for_Dogs
+  - action: utter_Q87
+
+- story: Q88
+  steps:
+  - intent: Training_Techniques_for_Leash_Walking_and_Handling_Anxiety_dogs
+  - action: utter_Q88
+
+- story: Q89
+  steps:
+  - intent: Walking_a_Dog
+  - action: utter_Q89
+
+- story: Q90
+  steps:
+  - intent: Feeding_a_Dog
+  - action: utter_Q90
+
+- story: Q91
+  steps:
+  - intent: Exercising_a_Dog
+  - action: utter_Q91
+
+- story: Q92
+  steps:
+  - intent: Playing_with_a_Dog
+  - action: utter_Q92
+
+- story: Q93
+  steps:
+  - intent: Training_a_Dog
+  - action: utter_Q93
